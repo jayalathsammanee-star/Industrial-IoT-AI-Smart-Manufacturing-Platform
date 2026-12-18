@@ -1,0 +1,6 @@
+{
+  "name": "Industrial IoT & AI Smart Manufacturing Platform",
+  "description": "Enterprise Industrial IoT & AI predictive maintenance platform with live sensor telemetry, ML failure prediction, anomaly detection, 2D digital twin, OEE production analytics, energy monitoring, and AI industrial assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
